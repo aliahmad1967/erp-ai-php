@@ -1,0 +1,7 @@
+{
+    "sqltools.connections": [],
+    "sqltools.disableDiagnostics": ["mssql"],
+    "files.associations": {
+        "*.sql": "mysql"
+    }
+}
